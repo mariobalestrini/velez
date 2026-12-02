@@ -35,7 +35,7 @@
 
     <!-- === ESTILOS (TAILWIND CDN), FUENTES Y SCRIPTS BASE === -->
     <script src="https://cdn.tailwindcss.com"></script>
-    <script src="./posiciones.js?v=20261126v=20261202c"></script>
+    <script src="./posiciones.js?v=20261202c"></script>
     <script src="./efemerides.js?v=20261125"></script>
     <script src="./js/efemerides-api.js?v=20261125"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -418,6 +418,37 @@
         </section>
 
         <!-- ================================================================
+             BANNER DESTACADO: ARMÁ TU XI IDEAL (/onceideal)
+             ================================================================ -->
+        <section aria-label="Armá tu XI Ideal de Vélez" class="relative overflow-hidden rounded-2xl bg-gradient-to-r from-[#0e192b] via-[#121721] to-[#0a2240] border border-[#0055a5]/70 shadow-xl">
+            <div class="p-4 sm:px-6 sm:py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div class="flex items-center gap-3.5 min-w-0">
+                    <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-xl bg-[#0055a5]/25 border border-[#0055a5]/60 flex items-center justify-center flex-shrink-0 text-pizarra-electric shadow-inner">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                            <rect x="3" y="4" width="18" height="16" rx="2" stroke-width="1.8"/>
+                            <line x1="12" y1="4" x2="12" y2="20" stroke-width="1.5"/>
+                            <circle cx="12" cy="12" r="2.5" stroke-width="1.5"/>
+                        </svg>
+                    </div>
+                    <div class="min-w-0">
+                        <div class="flex items-center gap-2 mb-0.5">
+                            <span class="px-1.5 py-0.5 rounded bg-[#0055a5] text-white font-mono font-bold uppercase tracking-wider text-[10px]">MODO DT</span>
+                            <span class="font-mono text-[11px] text-pizarra-electric font-bold uppercase">Interactivo</span>
+                        </div>
+                        <h3 class="font-display text-xl sm:text-2xl font-extrabold uppercase tracking-wide text-white leading-tight">
+                            Armá tu XI Ideal de Vélez
+                        </h3>
+                        <p class="text-xs text-slate-300 mt-0.5">Elegí tu esquema táctico, pará a tus 11 titulares y compartilo en redes.</p>
+                    </div>
+                </div>
+                <a href="/onceideal" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-[#0055a5] hover:bg-[#0066cc] border border-pizarra-electric/40 text-xs font-mono font-bold uppercase tracking-wider text-white shadow-[0_0_20px_rgba(0,85,165,0.45)] transition active:scale-95 flex-shrink-0">
+                    <span>Armar mi XI</span>
+                    <span aria-hidden="true">→</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- ================================================================
              SECCIÓN 3: RACHAS (ÚLTIMOS 5 PARTIDOS Y PRÓXIMOS 4 ENCUENTROS)
              ================================================================ -->
         <section id="sec-rachas" class="scroll-mt-24 grid grid-cols-1 lg:grid-cols-12 gap-6">
@@ -573,6 +604,15 @@
                         <!-- Capa donde se posicionan dinámicamente los 11 dorsales -->
                         <div id="pitch-players-layer" class="absolute inset-0"></div>
                     </div>
+                </div>
+
+                <!-- Pie contextual: acceso directo al creador de XI Ideal -->
+                <div class="px-4 py-3 bg-[#0e131c] border-t border-pizarra-border flex flex-wrap items-center justify-between gap-2.5">
+                    <span class="text-xs text-slate-300">¿Cambiarías algún nombre o esquema?</span>
+                    <a href="/onceideal" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-[#0055a5]/25 hover:bg-[#0055a5] border border-[#0055a5] text-[11px] font-mono font-bold uppercase text-pizarra-electric hover:text-white transition active:scale-95">
+                        <span>Armar mi XI Ideal</span>
+                        <span aria-hidden="true">→</span>
+                    </a>
                 </div>
             </div>
 
